@@ -1,0 +1,21 @@
+*.csv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.sql text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.html text eol=lf
+*.json text eol=lf
+*.ipynb text eol=lf
+
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
+*.pdf binary
+*.pptx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pbix binary
+*.twb binary
+*.twbx binary
